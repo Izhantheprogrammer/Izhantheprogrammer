@@ -1,13 +1,1 @@
-<p align="center"><img src="assets/hero.svg" alt="Izhan Shah. I build practical systems, not just websites. Software Engineering at COMSATS University Islamabad." width="100%"></p>
-
-I'm a software engineering student in Islamabad who likes building things people can actually use.
-
-<p><img src="assets/stack.svg" alt="Stack: Python, Django, Flask, Node.js, Express, HTML, CSS, JavaScript, Bootstrap, WordPress, SQL, Oracle 19c, SQLite, Git, Figma" width="100%"></p>
-
-### Featured
-
-<p><a href="https://github.com/Izhantheprogrammer/SkillBridge-AI"><img src="assets/skillbridge.svg" alt="SkillBridge AI: career readiness analyzer built with Python and Flask" width="100%"></a></p>
-
-### Find me
-
-[Portfolio](https://izhantheprogrammer.github.io) · [LinkedIn](https://www.linkedin.com/in/izhan-shah-99068a295) · [Email](mailto:izhanshah17@gmail.com)
+<p><img src="assets/01-hero.svg" width="100%" align="top" alt="Izhan Shah. I build practical systems. Software Engineering, COMSATS University Islamabad."><img src="assets/02-ticker.svg" width="100%" align="top" alt="Python, Django, Flask, Node.js, Express, JavaScript, Bootstrap, WordPress, SQL, Oracle 19c, SQLite, Git, Figma"><img src="assets/03-flow.svg" width="100%" align="top" alt="How I build: interface, server, data"><a href="https://github.com/Izhantheprogrammer/SkillBridge-AI"><img src="assets/04-skillbridge.svg" width="100%" align="top" alt="SkillBridge AI, a career readiness analyzer"></a><img src="assets/05-campus.svg" width="50%" align="top" alt="CampusConnect, a full-stack university platform"><img src="assets/06-urbanjacks.svg" width="50%" align="top" alt="UrbanJacks Thrift, a thrift e-commerce store"><a href="https://izhantheprogrammer.github.io"><img src="assets/07-portfolio.svg" width="100%" align="top" alt="Open my portfolio"></a><a href="https://github.com/Izhantheprogrammer?tab=repositories"><img src="assets/08-repos.svg" width="25%" align="top" alt="Repositories"></a><a href="https://www.linkedin.com/in/izhan-shah-99068a295"><img src="assets/08-linkedin.svg" width="25%" align="top" alt="LinkedIn"></a><a href="mailto:izhanshah17@gmail.com"><img src="assets/08-email.svg" width="25%" align="top" alt="Email"></a><a href="https://izhantheprogrammer.github.io"><img src="assets/08-site.svg" width="25%" align="top" alt="Portfolio"></a></p>
